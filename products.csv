@@ -1,0 +1,21 @@
+product_id,product_name,category,unit_cost,selling_price
+101,Rice,Grocery,40,50
+102,Wheat Flour,Grocery,35,45
+103,Sugar,Grocery,30,40
+104,Cooking Oil,Grocery,110,135
+105,Tea,Beverages,180,220
+106,Coffee,Beverages,220,270
+107,Soap,Personal Care,20,30
+108,Shampoo,Personal Care,90,120
+109,Toothpaste,Personal Care,45,60
+110,Detergent,Household,60,80
+111,Biscuits,Snacks,15,25
+112,Chips,Snacks,20,30
+113,Juice,Beverages,25,40
+114,Milk,Dairy,28,38
+115,Butter,Dairy,150,190
+116,Cheese,Dairy,180,230
+117,Noodles,Grocery,18,28
+118,Pasta,Grocery,55,75
+119,Spices,Grocery,70,95
+120,Snacks,Snacks,22,35

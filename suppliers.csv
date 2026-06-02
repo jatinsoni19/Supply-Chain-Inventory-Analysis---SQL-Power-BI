@@ -1,0 +1,21 @@
+supplier_id,supplier_name,product_id,lead_time_days,supplier_rating
+4,Prime Distributors,101,2,2
+3,FastMove Ltd,102,5,4
+3,Alpha Traders,103,7,4
+1,FastMove Ltd,104,9,4
+2,Prime Distributors,105,4,2
+1,FastMove Ltd,106,8,4
+2,Prime Distributors,107,7,5
+4,FastMove Ltd,108,15,5
+1,FastMove Ltd,109,3,2
+4,FastMove Ltd,110,11,4
+2,FastMove Ltd,111,3,4
+1,Prime Distributors,112,11,5
+2,FastMove Ltd,113,2,4
+2,FastMove Ltd,114,14,2
+4,Prime Distributors,115,11,3
+1,FastMove Ltd,116,14,5
+3,Alpha Traders,117,7,5
+3,FastMove Ltd,118,8,5
+4,Alpha Traders,119,2,4
+2,FastMove Ltd,120,11,4
